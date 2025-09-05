@@ -1,0 +1,96 @@
+/* insira aqui sua estilização */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #111;
+    color: white;
+    overflow: hidden;
+}
+
+.hud {
+    position:fixed;
+    top: 0;
+    width: 100%;
+    height: 12vh;
+    background-color: #222;
+    display: flex;
+    align-items: center;
+    justify-content:  space-around;
+    padding: 2ex;
+    box-sizing: border-box;
+    z-index: 1000; 
+    
+}
+
+.vida-container {
+    background-color: #555;
+    width: 50vw;
+    height: 3ex;
+    border-radius: 1em;
+    overflow: hidden;
+}
+
+.vida {
+    width: 100%;
+    height: 100%;
+    background-color: green;
+    transition: width 0.3s, background-color 0.3s;
+}
+
+.energia {
+    font-size: 2rem;
+    margin: 0 1em;
+    transition: color 0.3s;
+}
+
+.pontuacao {
+    font-size: 1.5em;
+    width: 10ch;
+    text-align: right;
+    background: #333;
+    padding: 0.5ex;
+    border-radius: 0.5em;
+    transition: transform 0.2s;
+    
+}
+
+.game-area {
+    position: relative;
+    width: 100%;
+    height: calc(100vh - 12vh);
+    background-color: #222;
+    overflow: hidden;
+}
+
+.player {
+    position: absolute;
+    width: 5vmin;
+    height: 10vmin;
+    background-color: red;
+    border-radius: 1vmin;
+    transition: transform 0.1s;
+}
+
+.item {
+    position: absolute;
+    width: 3vmin;
+    height: 3vmin;
+    background-color: goldenrod;
+    border-radius: 50%;
+    animation: pulse 1s infinit alternate;
+}
+
+.enemy {
+    position: absolute;
+    width: 5vmin;
+    height: 5vmin;
+    background-color: purple;
+    border-radius: 50%;
+
+}
+
+@keyframes pulse {
+    0%{ transform: scale(1);}
+    100%{transform: scale(1.3);}
+}
