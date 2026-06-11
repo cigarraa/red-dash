@@ -21,5 +21,5 @@ Um jogo onde seu objetivo e coletar os itens sem ser atingido por seus inimigos,
 
 ## Autora
 
-- [@cigarraa](https://github.com/cigarraa)
+- [@LauraCirino](https://github.com/LauraCirino)
 
